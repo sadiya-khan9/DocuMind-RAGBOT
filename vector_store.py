@@ -8,7 +8,7 @@ COLLECTION_NAME = "documind_documents"
 def get_embeddings():
 
     return HuggingFaceEmbeddings(
-        model_name="./local_bge_model",
+        model_name="BAAI/bge-small-en-v1.5",
         model_kwargs={
             "device": "cpu"
         },
